@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AnimeVerse - discover popular anime, movies, genres and new releases.">
+    <title>AnimeVerse | Discover Anime</title>
+    <link rel="icon" type="image/svg+xml"
+href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff7417'/%3E%3Ctext x='50' y='68' font-size='52' font-weight='bold' text-anchor='middle' fill='white' font-family='Arial'%3EAV%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="navbar">
+<a href="index.html" class="logo">
+    <svg width="48" height="48" viewBox="0 0 100 100"
+         xmlns="http://www.w3.org/2000/svg">
+        <rect width="100" height="100" rx="22" fill="#ff7417"/>
+        <path d="M7 75 L25 25 H39 L57 75 H42 L32 46 L22 75 Z"
+              fill="white"/>
+        <path d="M48 25 H63 L73 55 L83 25 H98 L80 75 H66 Z"
+              fill="white"/>
+    </svg>
+    <span>AnimeVerse</span>
+</a>
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#popular">Popular</a>
+            <a href="#movies">Movies</a>
+            <a href="#genres">Genres</a>
+            <a href="#latest">Latest</a>
+        </nav>
+        <div class="nav-actions">
+            <a class="search-link" href="#popular">⌕</a>
+            <a class="login-btn" href="#footer">Sign In</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <img
+                class="hero-image"
+                src="https://img.ananweb.jp/2023/04/23104543/2346-kimetsu1-1024x602.jpg"
+                alt="Demon Slayer hero artwork"
+            >
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <span class="eyebrow hero-tag">
+                    ✦ &nbsp; #1 TRENDING ANIME
+                </span>
+                <h1>
+                    DEMON<br>
+                    <span>SLAYER</span>
+                </h1>
+                <div class="anime-meta">
+                    <span class="rating-star">★ 9.8</span>
+                    <span>2024</span>
+                    <span>Action</span>
+                    <span>Fantasy</span>
+                </div>
+                <p>
+                    Follow Tanjiro Kamado on his journey to save his
+                    sister and face powerful demons in a world of
+                    breathtaking adventures.
+                </p>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="#popular">
+                        ▶ &nbsp; Explore Anime
+                    </a>
+                    <a class="btn btn-outline" href="#about">
+                        More Details
+                    </a>
+                </div>
+            </div>
+            <div class="hero-count">
+                01 <span>/ 05</span>
+            </div>
+            <div class="hero-progress">
+                <span></span>
+            </div>
+        </section>
+        <section class="content-section" id="popular">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE COLLECTION</span>
+                    <h2>Popular Anime</h2>
+                </div>
+                <a class="view-all" href="#latest">
+                    View All <span>→</span>
+                </a>
+            </div>
+            <div class="anime-grid">
+                <article class="anime-card">
+                    <div class="poster">
+                        <img
+                            src="https://s.animeanime.jp/imgs/p/64XVvff3mD9cFhi_PU1_DqGg_6ytrq_oqaqr/488722.jpg?zoom=spacing"
+                            alt="Demon Slayer poster"
+                            loading="lazy"
+                        >
+                        <span class="poster-badge">SEASON 4</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Demon Slayer</h3>
+                        <p>Action · Fantasy · Adventure</p>
+                        <div class="card-rating">
+                            ★ 9.8 <span>TV Series</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="anime-card">
+                    <div class="poster">
+                        <img
+                            src="https://hips.hearstapps.com/hmg-prod/images/solo-leveling-6766dfa53dfd4.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop"
+                            alt="Solo Leveling poster"
+                            loading="lazy"
+                        >
+                        <span class="poster-badge">SEASON 2</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Solo Leveling</h3>
+                        <p>Action · Fantasy</p>
+                        <div class="card-rating">
+                            ★ 9.7 <span>TV Series</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="anime-card">
+                    <div class="poster">
+                        <img
+                            src="https://jujutsukaisen.jp/images/top_r/mv_re_new.jpg"
+                            alt="Jujutsu Kaisen poster"
+                            loading="lazy"
+                        >
+                        <span class="poster-badge">SEASON 2</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Jujutsu Kaisen</h3>
+                        <p>Action · Supernatural</p>
+                        <div class="card-rating">
+                            ★ 9.5 <span>TV Series</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="anime-card">
+                    <div class="poster">
+                        <img
+                            src="https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/a402a3cc46041fcb917d952312119aa8.png"
+                            alt="One Piece poster"
+                            loading="lazy"
+                        >
+                        <span class="poster-badge">ONGOING</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>One Piece</h3>
+                        <p>Adventure · Action</p>
+                        <div class="card-rating">
+                            ★ 9.9 <span>TV Series</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="anime-card">
+                    <div class="poster">
+                        <img
+                            src="https://static.posters.cz/image/750/attack-on-titan-shingeki-no-kyojin-key-art-i22808.jpg"
+                            alt="Attack on Titan poster"
+                            loading="lazy"
+                        >
+                        <span class="poster-badge">COMPLETE</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Attack on Titan</h3>
+                        <p>Action · Drama</p>
+                        <div class="card-rating">
+                            ★ 9.7 <span>TV Series</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="spotlight" id="about">
+            <img
+                class="spotlight-image"
+                src="https://api.otakubinge.com/storage/media/anime/gintamadeg/66ebb376281bcafb-preview.webp"
+                alt="Gintama spotlight artwork"
+                loading="lazy"
+            >
+            <div class="spotlight-shade"></div>
+            <div class="spotlight-content">
+                <span class="eyebrow">
+                    ANIMEVERSE EXCLUSIVE
+                </span>
+                <h2>
+                    THE WORLD OF<br>
+                    <span>ANIME</span>
+                </h2>
+                <p>
+                    Discover legendary anime heroes, unforgettable
+                    stories and incredible adventures. Your next
+                    favourite anime is waiting for you.
+                </p>
+                <a class="btn btn-primary" href="#popular">
+                    Explore Collection&nbsp; →
+                </a>
+            </div>
+        </section>
+        <section class="content-section" id="movies">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">CINEMATIC EXPERIENCE</span>
+                    <h2>Anime Movies</h2>
+                </div>
+                <a class="view-all" href="#movies">
+                    View All <span>→</span>
+                </a>
+            </div>
+            <div class="movie-grid">
+                <article class="movie-card">
+                    <div class="movie-poster">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/en/0/0b/Your_Name_poster.png"
+                            alt="Your Name movie poster"
+                            loading="lazy"
+                        >
+                        <span class="play-mark">▶</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Your Name</h3>
+                        <p>Romance · Fantasy · 2016</p>
+                    </div>
+                </article>
+                <article class="movie-card">
+                    <div class="movie-poster">
+                        <img
+                            src="https://printedoriginals.com/cdn/shop/products/spir4_1200x1200.jpg?v=1647008088"
+                            alt="Spirited Away movie poster"
+                            loading="lazy"
+                        >
+                        <span class="play-mark">▶</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Spirited Away</h3>
+                        <p>Adventure · Fantasy · 2001</p>
+                    </div>
+                </article>
+                <article class="movie-card">
+                    <div class="movie-poster">
+                        <img
+                            src="https://p2.bahamut.com.tw/B/2KU/09/efde0b5dcc7b331ac497b35d871kp215.JPG?v=1678086187888"
+                            alt="Suzume movie poster"
+                            loading="lazy"
+                        >
+                        <span class="play-mark">▶</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Suzume</h3>
+                        <p>Adventure · Fantasy · 2022</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="content-section genres-section" id="genres">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FIND YOUR INTEREST</span>
+                    <h2>Browse Genres</h2>
+                </div>
+            </div>
+            <div class="genre-grid">
+                <a class="genre-card" href="#popular">
+                    <span>⚔</span>
+                    <div>
+                        <h3>Action</h3>
+                        <small>Explore action anime</small>
+                    </div>
+                </a>
+                <a class="genre-card" href="#popular">
+                    <span>✦</span>
+                    <div>
+                        <h3>Fantasy</h3>
+                        <small>Enter another world</small>
+                    </div>
+                </a>
+                <a class="genre-card" href="#movies">
+                    <span>♡</span>
+                    <div>
+                        <h3>Romance</h3>
+                        <small>Stories of connection</small>
+                    </div>
+                </a>
+                <a class="genre-card" href="#popular">
+                    <span>☾</span>
+                    <div>
+                        <h3>Horror</h3>
+                        <small>Discover the unknown</small>
+                    </div>
+                </a>
+                <a class="genre-card" href="#latest">
+                    <span>☻</span>
+                    <div>
+                        <h3>Comedy</h3>
+                        <small>Find something funny</small>
+                    </div>
+                </a>
+                <a class="genre-card" href="#latest">
+                    <span>✧</span>
+                    <div>
+                        <h3>Sci-Fi</h3>
+                        <small>Beyond the future</small>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="content-section" id="latest">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FRESH FROM JAPAN</span>
+                    <h2>Latest Releases</h2>
+                </div>
+                <a class="view-all" href="#latest">
+                    View All <span>→</span>
+                </a>
+            </div>
+            <div class="latest-grid">
+                <article class="latest-card">
+                    <img
+                        src="https://wallpapercg.com/download/kaiju-no-8-mission-recon-7680x4320-30693.jpg"
+                        alt="Kaiju No. 8 artwork"
+                        loading="lazy"
+                    >
+                    <div>
+                        <span class="latest-label">FEATURED</span>
+                        <h3>Kaiju No. 8</h3>
+                        <p>Action · Sci-Fi</p>
+                    </div>
+                </article>
+                <article class="latest-card">
+                    <img
+                        src="https://kabekin.com/uploads/converted/24/07/01/2621502925-sougetsusou_frieren_20240701_pc_wallpaper_2560_kabekin-xo6N-2560x1440-MM-100.jpg"
+                        alt="Frieren artwork"
+                        loading="lazy"
+                    >
+                    <div>
+                        <span class="latest-label">FANTASY PICK</span>
+                        <h3>Frieren: Beyond Journey's End</h3>
+                        <p>Adventure · Fantasy</p>
+                    </div>
+                </article class="latest-card">
+                <article class="latest-card">
+                    <img
+                        src="https://gamek.mediacdn.vn/133514250583805952/2022/4/5/acr3-16491457395131727977268.jpg"
+                        alt="Spy x Family artwork"
+                        loading="lazy"
+                    >
+                    <div>
+                        <span class="latest-label">FAN FAVOURITE</span>
+                        <h3>Spy x Family</h3>
+                        <p>Comedy · Family</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="bottom-banner">
+            <div>
+                <span class="eyebrow">WELCOME TO ANIMEVERSE</span>
+                <h2>
+                    Your Anime Journey<br>
+                    Starts Here.
+                </h2>
+                <p>
+                    Explore stories. Discover heroes. Enjoy anime.
+                </p>
+            </div>
+            <a class="btn btn-primary" href="#home">
+                Explore Now&nbsp; →
+            </a>
+        </section>
+    </main>
+    <footer class="footer" id="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="logo" href="#home">
+                    ANIME<span>VERSE</span>
+                </a>
+                <p>
+                    Your destination for anime discovery and entertainment.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#popular">Popular Anime</a>
+                <a href="#movies">Movies</a>
+                <a href="#genres">Genres</a>
+            </div>
+            <div class="footer-links">
+                <h3>Information</h3>
+                <a href="#about">About Us</a>
+                <a href="#latest">Latest Releases</a>
+                <a href="#home">Back to Top</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AnimeVerse. All Rights Reserved.</p>
+            <p>Made for Anime Lovers <span>♥</span></p>
+        </div>
+    </footer>
+</body>
+</html>
